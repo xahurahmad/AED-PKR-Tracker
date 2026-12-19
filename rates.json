@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-18T12:20:15.470606Z",
-  "benchmark_rate": 75.2466,
+  "updated_at_utc": "2026-12-19T11:44:55.245166Z",
+  "benchmark_rate": 75.3735,
   "benchmark_source": "open.er-api.com (exchangerate-api.com)",
   "providers": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "name": "Index Exchange",
-      "rate": 75.6,
+      "rate": 75.9,
       "status": "Community-sourced (Masarif.ae)"
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "name": "LuLu Exchange",
-      "rate": 76.0,
+      "rate": 76.31,
       "status": "Community-sourced (Masarif.ae)"
     },
     {
