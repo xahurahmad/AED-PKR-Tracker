@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T13:55:49.413721Z",
-  "benchmark_rate": 75.2841,
+  "updated_at_utc": "2026-12-31T14:10:16.322886Z",
+  "benchmark_rate": 75.2823,
   "benchmark_source": "open.er-api.com (exchangerate-api.com)",
   "providers": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "name": "Index Exchange",
-      "rate": 75.9,
+      "rate": 76.5,
       "status": "Community-sourced (Masarif.ae)"
     },
     {
